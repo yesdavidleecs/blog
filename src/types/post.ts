@@ -1,6 +1,9 @@
-export type Post = {
-    id: string;
-    title: string;
-    excerpt: string;
-  };
-  
+/** Matches FastAPI `PostRead` */
+export type PostRead = {
+  id: number;
+  slug: string;
+  title: string;
+  content: string | null;
+  created_at: string;
+  updated_at: string;
+};
